@@ -28,7 +28,7 @@ jobs:
         uses: actions/checkout@v4
       - name: Retrieve approved internal website
         env:
-          SOURCE_REF: ${{ inputs.source_ref || '7e7a830322cdeb83c83bfa1c9e0a52ed5711a7be' }}
+          SOURCE_REF: ${{ inputs.source_ref || 'ed8fb608ff008386539f0d1f8afe957cb6e5c3a7' }}
         run: |
           git clone --depth 1 https://github.com/iccompsci/internal.git "$RUNNER_TEMP/iccs-internal-source"
           git -C "$RUNNER_TEMP/iccs-internal-source" fetch --depth 1 origin "$SOURCE_REF"
@@ -77,3 +77,5 @@ jobs:
 # Publication approval: sync internal/main at d46e3a3a6ec4c91d272c52f45b9a81bf568fc773 (2026-12-01 ET).
 
 # Publication approval: restore public analytics at internal commit 7e7a830322cdeb83c83bfa1c9e0a52ed5711a7be (2026-12-01 ET).
+
+# Publication approval: optimized landing page images at internal commit ed8fb608ff008386539f0d1f8afe957cb6e5c3a7 (2026-12-02 ET).
